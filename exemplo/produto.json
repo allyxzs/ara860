@@ -1,0 +1,31 @@
+{
+  "impressao": {
+    "altura_mm": 50,
+    "espacamento_mm": 4,
+    "largura_mm": 80,
+    "margem_mm": 10,
+    "sangria_mm": 3
+  },
+  "produto": {
+    "alergenos": [],
+    "conservacao": "Após aberto, manter refrigerado e consumir em 30 dias.",
+    "cor": "#7a3049",
+    "ingredientes": [
+      "jabuticaba",
+      "açúcar mascavo",
+      "suco de limão"
+    ],
+    "lote": "GJ-2026-014",
+    "marca": "Quintal da Vó Lina",
+    "nome": "Geleia de Jabuticaba",
+    "peso_liquido": {
+      "unidade": "g",
+      "valor": 240
+    },
+    "produtor": {
+      "endereco": "Estrada do Pomar, 123 — Vila Exemplo/SP",
+      "nome": "Quintal da Vó Lina (fictício)"
+    },
+    "validade": "2027-06-30"
+  }
+}
